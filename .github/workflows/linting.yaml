@@ -15,6 +15,6 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       # yamllint disable-line rule:line-length
-      - uses: paddyroddy/.github/actions/linting@83e4318ccc66b10ceda3c829fca47a15b380b14d # v0
+      - uses: paddyroddy/.github/actions/linting@ca2d15b8893cde01e6354e6a539bff195690f75f # v0
         with:
           pre-commit-config: ./.pre-commit-config.yaml

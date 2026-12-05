@@ -16,6 +16,6 @@ jobs:
     timeout-minutes: 2
     steps:
       # yamllint disable-line rule:line-length
-      - uses: paddyroddy/.github/actions/links@83e4318ccc66b10ceda3c829fca47a15b380b14d # v0
+      - uses: paddyroddy/.github/actions/links@ca2d15b8893cde01e6354e6a539bff195690f75f # v0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
