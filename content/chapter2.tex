@@ -408,7 +408,7 @@ A natural choice for the parameters in \cref{eq:chapter2_discrete_wavelets} is \
 \begin{equation}
 	\Psi^{j}_{\lambda}(t)
 	%
-	= 2^{-j/2} \Psi(2^{-j}t - \lambda).
+		= 2^{-j/2} \Psi(2^{-j}t - \lambda).
 \end{equation}
 %
 A necessary and sufficient condition for stable signal reconstruction is the so-called Parseval frame property
@@ -787,7 +787,7 @@ In Fourier space, the two-point correlator (or power spectrum) is given by
 \begin{equation}\label{eq:chapter2_power_spectrum}
 	\expval*{\fourier{f}(\vb*{k}) \conj{\fourier{f}}(\vb*{k'})}
 	%
-	= {(2\pi)}^{3} \delta^{3}(\vb*{k} - \vb*{k'}) \powerSpectrumDim{f},
+		= {(2\pi)}^{3} \delta^{3}(\vb*{k} - \vb*{k'}) \powerSpectrumDim{f},
 \end{equation}
 %
 where \(\powerSpectrumDim{f}\) is the dimensionless power spectrum which, by statistical isotropy, depends only on the magnitude of \(k=\abs{\vb*{k}}\).
@@ -849,7 +849,7 @@ The simplest of these is the three-point correlator
 \begin{equation}
 	\expval*{f(\vb*{k}_{1}) f(\vb*{k}_{2}) f(\vb*{k}_{3})}
 	%
-	= {(2\pi)}^{3} \delta^{3}(\vb*{k}_{1} + \vb*{k}_{2} + \vb*{k}_{3}) \bispectrum{f},
+		= {(2\pi)}^{3} \delta^{3}(\vb*{k}_{1} + \vb*{k}_{2} + \vb*{k}_{3}) \bispectrum{f},
 \end{equation}
 %
 which gives rise to the bispectrum \(\bispectrum{f}\) --- a symmetric function (due to statistical isotropy) of the three wavenumbers.
@@ -1068,7 +1068,7 @@ The variance of a Gaussian random field follows by
 		 & + \expval*{\harmonic{f} f_{\ell m'}} \expval*{\conj{\harmonic{f}} \conj{f_{\ell m'}}} \nonumber{} \\
 		%
 		 & + \expval*{\harmonic{f} \conj{f_{\ell m'}}} \expval*{\conj{\harmonic{f}} f_{\ell m'}}
-	\end{aligned} \nonumber{}                                                          \\
+	\end{aligned} \nonumber{}                                                                                                    \\
 	%
 	 & = \frac{1}{{(2\ell+1)}^{2}} \sum\limits_{m=-\ell}^{\ell} \sum\limits_{m'=-\ell'}^{\ell'}
 	%
@@ -1076,7 +1076,7 @@ The variance of a Gaussian random field follows by
 		 & \expval*{\harmonic{f} f_{\ell m'}} \expval*{\conj{\harmonic{f}} \conj{f_{\ell m'}}} \nonumber{} \\
 		%
 		 & + \expval*{\harmonic{f} \conj{f_{\ell m'}}} \expval*{\conj{\harmonic{f}} f_{\ell m'}}
-	\end{aligned} \nonumber{}                                                            \\
+	\end{aligned} \nonumber{}                                                                                                      \\
 	%
 	 & = \frac{1}{{(2\ell+1)}^{2}} \sum\limits_{m=-\ell}^{\ell} \sum\limits_{m'=-\ell'}^{\ell'}
 	%
@@ -1084,7 +1084,7 @@ The variance of a Gaussian random field follows by
 		 & \phaseFactor['] \expval*{\harmonic{f} \conj{f_{\ell(-m')}}} \phaseFactor['] \expval*{\conj{\harmonic{f}} f_{\ell(-m')}} \nonumber{} \\
 		%
 		 & + \powerSpectrum^{2} \delta_{m m'}
-	\end{aligned} \nonumber{}                            \\
+	\end{aligned} \nonumber{}                                                                  \\
 	%
 	%
 	 & = \frac{2}{{(2\ell+1)}^{2}} \sum\limits_{m=-\ell}^{\ell} \powerSpectrum^{2} \nonumber{}                                                                                                               \\
